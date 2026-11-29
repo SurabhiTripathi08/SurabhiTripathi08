@@ -17,8 +17,9 @@
 ### 💼 Experience & Roles
 
 -  **Final Round** ➔ Digital Address DPI Innovation Hackathon | Digital Governance Summit | Shaastra , IIT Madras
--  **Participant** ➔ Bharatiya Antariksh Hackathon 2026
--  
+-  **Participant** ➔ Bharatiya Antariksh Hackathon 2026 
+-  *Attend Final Round** at Ghazibad hacksynergy hackathon
+-   * Currently Playing the role of Student Ambsasador at GOOGLE (team gemini)
 
 ---
 
